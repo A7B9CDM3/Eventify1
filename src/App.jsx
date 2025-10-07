@@ -6,6 +6,7 @@ import Home from './pages/Home';
  import Events from './pages/Events';
  import Contact from './pages/Contact';
  import NotFound from './pages/NotFound';
+import Hero from './components/Hero';
 import './App.css';
 
 const App = () => {
@@ -21,8 +22,9 @@ const App = () => {
           </ul>
         </nav>
         <main>
+          {/* Creative hero shown above page content on root */}
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<><Hero /><Home /></>} />
             <Route path="/about" element={<About />} />
             <Route path="/events" element={<Events />} />
             <Route path="/contact" element={<Contact />} />
